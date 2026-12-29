@@ -75,6 +75,10 @@ This guide is organized into the following sections to help you get the most out
 * **[Reference](../security/index.md#3-reference-information-oriented)**: Authoritative technical specifications including the [SOC 2 & ISO 27001 control matrix](../security/reference/soc2-iso27001-control-matrix.md), [audit event schema](../security/reference/audit-event-schema.md), [Okta SSO & MFA architecture spec](../security/reference/sso-okta-architecture-spec.md), and [security CLI commands](../security/reference/security-cli-reference.md).
 * **[Explanation](../security/index.md#4-explanation-understanding-oriented)**: Architectural discussions on the [trust boundary and threat model](../security/explanation/trust-boundary-and-threat-model.md), [TDD-driven SSDLC](../security/explanation/ssdlc-and-tdd-philosophy.md), and [AES-256-GCM encryption hierarchy](../security/explanation/encryption-and-key-hierarchy.md).
 
+### 12. [Glossary](glossary.md)
+* What the words used in Duckle mean, from **canvas** to **workspace**.
+* Notes for **translators** on the words that are easy to get wrong.
+
 ---
 
 ## Core Visual Concepts
